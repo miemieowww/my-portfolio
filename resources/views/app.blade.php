@@ -3345,32 +3345,30 @@
                     </ul>
                 </div>
 
-                <!-- Column 3: Contact -->
-                <div class="footer-col footer-contact">
-                    <h3 class="footer-heading">Contact</h3>
-                    <div class="contact-row">
-                        <div class="contact-info">
-                            <span class="contact-icon">&#9993;</span>
-                            <span>nurulainamira004@gmail.com</span>
-                        </div>
-                        <button type="button" class="copy-btn" data-copy="nurulainamira004@gmail.com">Copy</button>
-                    </div>
+               <!-- Column 3: Contact -->
+<div class="footer-col footer-contact">
+    <h3 class="footer-heading">Contact</h3>
+    <div class="contact-row">
+        <div class="contact-info">
+            <span class="contact-icon">&#9993;</span>
+            <a href="mailto:nurulainamira004@gmail.com">nurulainamira004@gmail.com</a>
+        </div>
+    </div>
 
-                    <div class="contact-row">
-                        <div class="contact-info">
-                            <span class="contact-icon">&#128222;</span>
-                            <span>+60 11-3998 8965</span>
-                        </div>
-                        <button type="button" class="copy-btn" data-copy="+601139988965">Copy</button>
-                    </div>
+    <div class="contact-row">
+        <div class="contact-info">
+            <span class="contact-icon">&#128222;</span>
+            <a href="tel:+601139988965">+60 11-3998 8965</a>
+        </div>
+    </div>
 
-                    <div class="contact-row">
-                        <div class="contact-info">
-                            <span class="contact-icon">&#128049;</span>
-                            <a href="https://github.com/miemieowww" target="_blank" rel="noopener noreferrer">GitHub</a>
-                        </div>
-                    </div>
-                </div>
+    <div class="contact-row">
+        <div class="contact-info">
+            <span class="contact-icon">&#128049;</span>
+            <a href="https://github.com/miemieowww" target="_blank" rel="noopener noreferrer">GitHub</a>
+        </div>
+    </div>
+</div>
             </div>
 
             <hr class="footer-divider" />
