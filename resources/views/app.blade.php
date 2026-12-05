@@ -346,42 +346,42 @@
         }
 
         #home .hero-visual {
-            position: relative;
-            display: flex;
-            flex-direction: column;
-            align-items: center;
-            flex-shrink: 0;
-            opacity: 0;
-            animation: heroVisualEnter 0.9s cubic-bezier(0.22, 1, 0.36, 1) 0.25s forwards,
-                heroFloat 5.5s ease-in-out 1.1s infinite;
-        }
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    flex-shrink: 0;
+    opacity: 0;
+    animation: heroVisualEnter 0.9s cubic-bezier(0.22, 1, 0.36, 1) 0.25s forwards,
+        heroFloat 5.5s ease-in-out 1.1s infinite;
+}
 
-        #home .avatar-circle {
-            width: clamp(156px, 20vw, 236px);
-            aspect-ratio: 1 / 1;
-            height: auto;
-            border-radius: 50%;
-            padding: 5px;
-            background: linear-gradient(135deg, #facc15, #ca8a04);
-            box-shadow: 0 0 35px rgba(250, 204, 21, 0.2);
-            transition: transform 0.35s ease, box-shadow 0.35s ease;
-        }
+#home .avatar-circle {
+    /* Dibesarkan lagi daripada clamp(185px, 24vw, 280px) */
+    width: clamp(215px, 28vw, 330px);
+    aspect-ratio: 1 / 1;
+    height: auto;
+    border-radius: 50%;
+    padding: 7px; /* Disesuaikan dengan saiz baharu */
+    background: linear-gradient(135deg, #facc15, #ca8a04);
+    box-shadow: 0 0 35px rgba(250, 204, 21, 0.2);
+    transition: transform 0.35s ease, box-shadow 0.35s ease;
+}
 
-        #home .hero-visual:hover .avatar-circle {
-            transform: scale(1.03);
-            box-shadow: 0 0 45px rgba(250, 204, 21, 0.35);
-        }
+#home .hero-visual:hover .avatar-circle {
+    transform: scale(1.03);
+    box-shadow: 0 0 45px rgba(250, 204, 21, 0.35);
+}
 
-        #home .avatar-circle img {
-            width: 100%;
-            height: 100%;
-            object-fit: cover;
-            object-position: top center;
-            border-radius: 50%;
-            display: block;
-            background-color: var(--bg-card);
-        }
-
+#home .avatar-circle img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: top center;
+    border-radius: 50%;
+    display: block;
+    background-color: var(--bg-card);
+}
         #home .avatar-tag {
             margin-top: -16px;
             background-color: var(--bg-card);
