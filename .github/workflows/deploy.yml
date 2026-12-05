@@ -43,7 +43,7 @@ jobs:
 
       - name: Build static site from Laravel
         run: |
-          sudo apt-get update && sudo apt-get install -y wget
+          sudo apt-get update && sudo apt-get install -y wget curl
           mkdir -p dist
           cp -r public/* dist/
           rm -f dist/index.php dist/.htaccess
@@ -51,7 +51,11 @@ jobs:
           SERVER_PID=$!
           sleep 3
           wget --mirror --convert-links --adjust-extension --page-requisites --no-parent --no-host-directories --directory-prefix=dist http://127.0.0.1:8000/ || true
+          if [ ! -f dist/index.html ]; then
+            curl -sL http://127.0.0.1:8000/ -o dist/index.html || true
+          fi
           kill $SERVER_PID
+          ls -la dist
 
       - name: Upload Pages artifact
         uses: actions/upload-pages-artifact@v3
