@@ -21,7 +21,7 @@ $certificates = [
         'image' => 'images/certs/dean-list.png',
         'pdf' => 'docs/certs/dean-list.pdf',
         'skills' => ['Academic Excellence', 'Software Development', 'Problem Solving'],
-        'description' => 'Awarded for achieving Dean’s List standing across three consecutive semesters with a CGPA (HPNM) of 3.68.',
+        'description' => "Awarded for achieving Dean's List standing across three consecutive semesters with a CGPA (HPNM) of 3.68.",
     ],
     'hr-prims-piex-2024' => [
         'title' => 'HR-PriMS — Gold Medal & Best Booth (PIEx 2024)',
@@ -55,46 +55,14 @@ $certificates = [
     ],
 ];
 
-Route::get('/', function () {
-    $projects = [
-        [
-            'title' => 'HR-PriMS (Human Resources Prison Management System)',
-            'tag' => 'Front-End & UI/UX',
-            'summary' => 'Front-end interface, UI/UX mockups, and flowcharts for Jabatan Penjara Malaysia to streamline data entry, validation, and retrieval.',
-            'github' => 'https://github.com',
-        ],
-        [
-            'title' => 'Salon Management System',
-            'tag' => 'Laravel',
-            'summary' => 'Appointment scheduling and service management web application.',
-            'github' => 'https://github.com',
-        ],
-        [
-            'title' => 'Travel Booking UI',
-            'tag' => 'Web UI',
-            'summary' => 'Responsive travel search and booking interface with clean UX.',
-            'github' => 'https://github.com',
-        ],
-    ];
+Route::view('/', 'home')->name('home');
+Route::view('/about', 'about')->name('about');
+Route::view('/education', 'education')->name('education');
+Route::view('/experience', 'experience')->name('experience');
+Route::view('/projects', 'projects')->name('projects');
+Route::view('/contact', 'contact')->name('contact');
 
-    return view('home', compact('projects'));
-})->name('home');
-
-Route::get('/about', function () {
-    return view('about');
-})->name('about');
-
-Route::get('/journey', function () {
-    return view('journey');
-})->name('journey');
-
-Route::get('/projects', function () {
-    return view('projects');
-})->name('projects');
-
-Route::get('/skills-involvement', function () {
-    return view('skills-involvement');
-})->name('skills.involvement');
+Route::view('/skills-involvement', 'skills-involvement')->name('skills.involvement');
 
 Route::get('/certificates', function () use ($certificates) {
     return view('certificates', compact('certificates'));
@@ -109,4 +77,3 @@ Route::get('/certificate/{slug}', function ($slug) use ($certificates) {
         'allCertificates' => $certificates,
     ]);
 })->name('certificate.show');
-
